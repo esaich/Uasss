@@ -1,8 +1,5 @@
 import java.util.Scanner;
 
-
-
-
 // Tugas 3: Class Item
 class Item {
     private int kode;
@@ -249,6 +246,7 @@ public class MiniMarketProjectUAS {
                 
                 boolean berhasil = false;
                 
+
                 switch (pilihan) {
                     case 1:
                         System.out.print("Stok baru: ");
